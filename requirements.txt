@@ -1,59 +1,15 @@
-# -*- coding: utf-8 -*-
-# 实验3：命名实体识别
-# 适用环境：Windows 64 位、Python 3.10.22、pip 24.0。
-# PyTorch 使用 CUDA 12.4 版；Python 和 Conda 环境需另行创建。
-#
-# 激活 Conda 环境后，在本文件所在目录依次执行：
-# 1. python -m pip install --no-cache-dir --index-url https://pypi.tuna.tsinghua.edu.cn/simple setuptools==79.0.1 wheel==0.45.1 setuptools-scm==8.3.1
-# 2. python -m pip install --no-cache-dir --no-build-isolation --use-pep517 -r requirements.txt
-# 3. python -m pip check
-#
-# 构建工具必须提前安装；requirements 中的排列顺序不保证安装顺序。
-# seqeval 按源码构建，构建时使用第一步安装的工具。
-
---index-url https://pypi.tuna.tsinghua.edu.cn/simple
---extra-index-url https://download.pytorch.org/whl/cu124
---no-binary=seqeval
-
-# 构建工具
-setuptools==79.0.1
-wheel==0.45.1
-setuptools-scm==8.3.1
-
-# 实验直接依赖
-torch==2.6.0+cu124
-transformers==4.27.4
+# Python 3.10；Ubuntu + RTX 5070 Laptop
+# 已有 torch 2.11.0+cu130 时保留，无需重复安装 CUDA Toolkit。
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.11.0+cu130
+transformers==4.57.6
 ltp==4.2.14
-numpy==1.24.4
-scipy==1.10.1
-scikit-learn==1.1.3
-seqeval==1.2.2
-pytorch-crf==0.7.2
-tqdm==4.67.3
-
-# 与原 requirements-course.txt 保持一致的其余固定依赖
-Jinja2==3.1.6
-MarkupSafe==3.0.3
-PyYAML==6.0.3
-certifi==2026.10.23
-charset-normalizer==3.5.2
-cloudpickle==3.1.3
-colorama==0.4.6
-filelock==4.1.0
-fsspec==2026.9.0
-huggingface_hub==0.36.2
-idna==3.20
-joblib==1.6.0
 ltp-core==0.1.4
 ltp-extension==0.1.13
-mpmath==1.3.0
-networkx==3.4.2
-packaging==26.3
-regex==2026.9.29
-requests==2.34.2
-sympy==1.13.1
-threadpoolctl==3.8.0
-tokenizers==0.13.3
-tomli==2.5.0
-typing_extensions==4.16.0
-urllib3==2.8.0
+pytorch-crf==0.7.2
+numpy==2.2.6
+scipy==1.15.3
+scikit-learn==1.7.2
+seqeval==1.2.2
+tqdm==4.70.1
+huggingface-hub>=0.34,<1.0
